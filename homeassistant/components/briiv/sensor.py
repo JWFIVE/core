@@ -22,7 +22,7 @@ async def async_setup_entry(
     async_add_entities: AddConfigEntryEntitiesCallback,
 ) -> None:
     """Set up the Briiv sensors."""
-    api: BriivAPI = entry.runtime_data.api
+    api: BriivAPI = entry.runtime_data
 
     # Get serial number from entry data
     serial_number = entry.data["serial_number"]
